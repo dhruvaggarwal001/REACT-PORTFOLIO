@@ -9,11 +9,14 @@ const Header = () => {
                     paddingTop: "50px", fontStyle: "italic"}}>(Front-End Developer)</h2>
                 <div>
                     <a style={{fontSize: "20px", fontWeight: "700", color: "brown", 
-                    textDecoration: "none", paddingRight: "50px"}} href="">LinkedIn</a>
+                    textDecoration: "none", paddingRight: "50px"}} href="https://www.linkedin.com/in/dhruv-aggarwal-38a7232b8/">
+                        LinkedIn</a>
                     <a style={{fontSize: "20px", fontWeight: "700", color: "brown", 
-                    textDecoration: "none", paddingRight: "50px"}} href="">E-Mail</a>
+                    textDecoration: "none", paddingRight: "50px"}} href="dhruvaggarwal5314@gmail.com">
+                        E-Mail</a>
                     <a style={{fontSize: "20px", fontWeight: "700", color: "brown", 
-                    textDecoration: "none", paddingRight: "50px"}} href="">Github</a>
+                    textDecoration: "none", paddingRight: "50px"}} href="https://github.com/dhruvaggarwal001">
+                        Github</a>
                 </div>
             </div>
             <div style={{display: "flex", justifyContent: "space-between", alignItems: "center"}}>
